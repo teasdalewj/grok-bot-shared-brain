@@ -75,7 +75,7 @@ An earlier snapshot on November 29, 2026, showed 3,181 vs 49,244 tokens, also ab
 
 ## Research basis
 
-I did not start from a vendor memory product. The pattern is a small markdown index, topic files behind it, one writer, and a cleanup pass. These public sources describe related ideas. I include a link only where I could open the page.
+I did not start from a vendor memory product. The pattern is a small markdown index, topic files behind it, one writer, and a cleanup pass. These public sources describe related ideas.
 
 - [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory) (Anthropic, November 6, 2026). Describes a small index plus topic files, and a "dreaming" pass that regularly fixes or removes stale notes. Our cleanup pass is the part we adopted. Claude Code's auto memory documents the same 200-line / 25 KB index cap in [How Claude remembers your project](https://code.claude.com/docs/en/memory).
 - [FEB-30](https://arxiv.org/abs/2610.22209) (*Beyond Downstream QA: Rethinking How We Evaluate Agent Memory*). In that study, a representative memory system classified write operations (create, update, reinforce, supersede) correctly only about 20% of the time, a failure that downstream question-answering scores did not show. That is a reason for one writer, and for treating notes as pointers rather than letting agents maintain the store themselves.
