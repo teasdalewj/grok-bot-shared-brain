@@ -14,7 +14,8 @@ A shared brain is a small markdown index plus topic files. It exists so every ag
 - The brain is never evidence. An index row is a short summary and a pointer to a live source.
 - Do not store secrets, passwords, tokens, or key values in the index or in topic files.
 - Do not copy information that git, the code, or a live status check can answer.
-- When a fact changes, mark the old row `superseded` and add a new dated row. Do not silently rewrite history.
+- When a fact changes, mark the old row `superseded`, copy it verbatim to `archive/INDEX-superseded.md`, remove it from `INDEX.md`, and add a new dated row. Do not silently rewrite history, and do not keep `superseded` or `expired` rows in the index.
+- Fast-changing daily status does not get a new dated row in `INDEX.md`. Keep one “Current status” row in the topic file for that status, and keep one pointer row in `INDEX.md` to that topic.
 
 ## Re-check the live source
 
@@ -34,7 +35,9 @@ Run this after a batch of finished work, and on a regular schedule (daily is a r
 - [ ] Only the designated writer runs the pass.
 - [ ] Back up the index before writing (for example, a dated `INDEX.bak-...` copy).
 - [ ] Live-check every short-lived status row against its source.
-- [ ] On drift, mark the old row `superseded` and add a new dated row. Do not silently edit.
+- [ ] On drift, mark the old row `superseded`, append it verbatim to `archive/INDEX-superseded.md`, remove it from `INDEX.md`, and add a new dated row. Do not silently edit.
+- [ ] Confirm no row with status `superseded` or `expired` remains in `INDEX.md`.
+- [ ] For each daily status, update the single “Current status” row in its topic file in place. Update the dates on its pointer row in `INDEX.md`; do not add a new dated status row to the index.
 - [ ] Drop task state and anything a repository or a status check already answers.
 - [ ] Keep `INDEX.md` at or under 200 lines or 25 KB, whichever comes first.
 - [ ] Confirm each remaining pointer still leads to the right live source.

@@ -6,8 +6,8 @@ Copy these files into your own workspace and replace the examples.
 |---|---|
 | `INDEX.md` | Small shared index. Cap: 200 lines or 25 KB. |
 | `topics/TOPIC-NOTE.md` | Topic-file template, opened only when an index row names it. |
-| `BRAIN-RULES.md` | Single writer, notes as pointers, live re-check, cleanup checklist. |
-| `REVIEW-GATES.md` | Author agent, independent reviewer, method/fit check, CI guard, human approver. |
+| `BRAIN-RULES.md` | Single writer, notes as pointers, live re-check, archive on supersede, status in topic files, cleanup checklist. |
+| `REVIEW-GATES.md` | Author agent, independent reviewer bot, method/fit check, CI guard, bot merge. |
 | `HANDOFF-BRIEF.md` | Standard handoff with verifiable done-checks. |
 | `measure_tokens.py` | Compare index vs log token counts (tiktoken `cl100k_base`). |
 | `requirements.txt` | Python dependency for the script. |
